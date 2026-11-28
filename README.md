@@ -20,7 +20,7 @@ Inspired by *Anomaly*, an effect plugin by iFeature in collaboration with Virtua
 
 ## Features
 
-- **Real-time frequency shifting** of up to ±20 kHz, built on `freqshift~`
+- **Real-time frequency shifting** of up to ±10 kHz, built on `freqshift~`
 - **Multiband mode**: click and drag on the spectroscope to choose which frequency band gets processed
 - **MIDI key tracking**: the shift scales with the played note, with adjustable amount and tonal center
 - **Key Attack**: glide (portamento) between shift values as notes change, up to 2 s
